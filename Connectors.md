@@ -7,7 +7,7 @@ While many phenotype definitions combine the logic to extract one or more patien
 Several existing connectors are available within Phenoflow for common standards (OMOP, FHIR, i2b2 and local CSV read), but it is also possible to author a new connector, for those standards used within an organisation:
 
 1. Obtains credentials for the main Phenoflow library, or [run a copy of the library locally](Usage#private-instance).
-2. If you are wishing to add a new connector to one or more existing phenotypes (e.g. to execute existing logic against a new data source), then first [import]([../blob/master/web/test]) those definitions.
+2. If you are wishing to add a new connector to one or more existing phenotypes (e.g. to execute existing logic against a new data source), then first [import](../blob/master/web/test) those definitions.
 3. Author a connector template with the required structure.
     1. Phenoflow connectors are single files written in a supported programming language (Javascript, Python or KNIME), which gather a set of _all_ patient records from a data source and output them as a CSV file with a specific structure. Note that no processing of the data takes place within a connector.
     2. The structure of the output CSV file should be as follows:

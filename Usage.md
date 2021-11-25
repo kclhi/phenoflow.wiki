@@ -18,6 +18,6 @@ Moreover, newly-authored definitions need to be attributed to a user.
 
 To create a new user:
 
-1. Edit `TB1` within the [basic test suite](../../blob/master/web/test/basic.js) to specify a username of choice (default: `martinchapman`) and edit the [development](../../blob/master/web/config/development.js) configuration file to specify a password of choice (default: `password`).
+1. Edit `TB1` within the [basic test suite](../blob/master/web/test/basic.js) to specify a username of choice (default: `martinchapman`) and edit the [development](../blob/master/web/config/development.js) configuration file to specify a password of choice (default: `password`).
 2. Run `npx mocha -g 'TB1' --exit`
 
