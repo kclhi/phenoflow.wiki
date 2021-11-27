@@ -8,11 +8,11 @@ If the primary logic of a definition is to identify one or more codes from one o
 
 The content of the codelists themselves can vary; Phenoflow supports a variety of common ways to structure codelists, broadly with a column containing the codes themselves, and a description column providing more detail on each code.
 
-Once in the correct format, codelists should be compressed and submitted as a zipped folder to the [importCodelists](http://localhost:3003/phenoflow/docs/#/default/post_phenoflow_importer_importCodelists) endpoint, along with other information about the definition.
+Once in the correct format, codelists should be compressed and submitted as a zipped folder to the [importCodelists](https://kclhi.org/phenoflow/docs/#/default/post_phenoflow_importer_importCodelists) endpoint, along with other information about the definition.
 
 ## 2. Keywords
 
-Keywords are used as the basis for creating (NLP-based) definitions in much the same way as codelists. A single CSV file (with a column named `keywords`) containing the keywords relating to a given condition is submitted to the [importKeywordList](http://localhost:3003/phenoflow/docs/#/default/post_phenoflow_importer_importKeywordList) endpoint.
+Keywords are used as the basis for creating (NLP-based) definitions in much the same way as codelists. A single CSV file (with a column named `keywords`) containing the keywords relating to a given condition is submitted to the [importKeywordList](https://kclhi.org/phenoflow/docs/#/default/post_phenoflow_importer_importKeywordList) endpoint.
 
 ## 3. Defined steps
 
@@ -32,7 +32,7 @@ Steplists are CSV files with two columns: `logicType` indicating to Phenoflow wh
 
 #### Example
 
-The simplest steplist is one that is simply a codelist, much like a [direct codelist import](#codelists). Such a steplist would look like the following:
+The simplest steplist is one that is simply a codelist, much like a [direct codelist import](#1-codelists). Such a steplist would look like the following:
 
 ```plaintext
 logicType,param
@@ -56,7 +56,7 @@ Here, any patients that fall outside the age range will be instantly excluded. H
 
 ### Importing a steplist
 
-A steplist CSV should be submitted along with a zipped folder containing all referenced codelists to the [importSteplist](http://localhost:3003/phenoflow/docs/#/default/post_phenoflow_importer_importSteplist) endpoint, along with relevant details of the definition.
+A steplist CSV should be submitted along with a zipped folder containing all referenced codelists to the [importSteplist](https://kclhi.org/phenoflow/docs/#/default/post_phenoflow_importer_importSteplist) endpoint, along with relevant details of the definition.
 
 ## 4. Defined steps with branches
 
@@ -103,4 +103,4 @@ branch,branchB.csv
 
 ### Importing a steplist with branches
 
-To upload a definition to Phenoflow that contains branches, the parent steplist should be collected along with a zipped folder containing any codelists referenced from the parent steplist as well as any branch CSVs, and the codelists they reference. These should all be submitted to the [importSteplist](http://localhost:3003/phenoflow/docs/#/default/post_phenoflow_importer_importSteplist) endpoint, along with relevant details of the definition.
+To upload a definition to Phenoflow that contains branches, the parent steplist should be collected along with a zipped folder containing any codelists referenced from the parent steplist as well as any branch CSVs, and the codelists they reference. These should all be submitted to the [importSteplist](https://kclhi.org/phenoflow/docs/#/default/post_phenoflow_importer_importSteplist) endpoint, along with relevant details of the definition.

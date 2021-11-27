@@ -8,12 +8,12 @@ The endpoints Phenoflow offers to support this functionality are detailed [here]
 
 In addition, the Phenoflow library can also be run locally, as a private instance, allowing the functionality offered by the library -- such as computable version generation and the generation of customised connectors -- to be used without sending any definition data to the public instance. In this way, the library operates much more like a software package, albeit still accessed via a service interface.
 
-Phenoflow can be installed as a private instance by following the repository README. Once running, the endpoints available are detailed [here](http://localhost:3003/phenoflow/docs).
+Phenoflow can be installed as a private instance by following the repository README. Once running, the endpoints available are detailed [here](https://kclhi.org/phenoflow/docs).
 
 ### Adding a new user
 
 Although local instances of the Phenoflow library -- deployed to individual, non-web accessible machines -- do not need to have their functionality restricted, each local instance is effectively a mirror of the main library, and thus these restrictions remain in place.
-As such, while local test cases can be written that bypass login restrictions, key activities, such as [adding new definitions](New definitions), are still likely to be conducted using protected API endpoints, and thus a username and password will be required.
+As such, while local test cases can be written that bypass login restrictions, key activities, such as [adding new definitions](New-definitions), are still likely to be conducted using protected API endpoints, and thus a username and password will be required.
 Moreover, newly-authored definitions need to be attributed to a user. 
 
 To create a new user:
