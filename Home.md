@@ -1,4 +1,4 @@
-[Phenoflow](https://kclhi.org/phenoflow) is an electronic health record phenotype library that stores definitions under a standard model, and allows computable forms of those definitions to be downloaded, which can then be executed against local datasets.
+[Phenoflow](https://kclhi.org/phenoflow) is an electronic health record phenotype library that stores definitions under a standard model, and allows computable forms of those definitions to be downloaded. These can then be executed against local datasets.
 
 Although predominantly designed to support research into [next-generation phenotype libraries](https://doi.org/10.1093/gigascience/giab059), Phenoflow holds real definitions and is thus also designed to support both researchers and clinicians in analysing patient datasets.
 
