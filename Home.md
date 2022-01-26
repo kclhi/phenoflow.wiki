@@ -11,7 +11,7 @@ Specifically, Phenoflow offers the ability to:
   * Author a new connector, for proprietary data standards.
   * Customise the realisation of the phenotype logic itself, selecting languages that are most suitable for further development.
 * Upload specifications for new definitions, to be hosted on the site.
-* Reference persistent identifiers for phenotypes, allowing them to be referenced in published works.
+* Create persistent identifiers for phenotypes, allowing them to be referenced in published works.
 
 Phenoflow aims to ensure phenotype definitions are easy to execute (**portable**), capture the logic intended by the definition author(s) accurately (**reproducible**) and are **validated**.
 
