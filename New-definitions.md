@@ -28,7 +28,7 @@ Steplists are CSV files with two columns: `logicType` indicating to Phenoflow wh
 | codelistExclude | \[codelistA.csv\] | A step that excludes a patient if they have 1 or more codes from the referenced codelist | codelistExclude,abdominal-aortic-aneurysm-2_cpt.csv |
 | age | \[Min age (incl)\]:\[Max age (excl)\] | A step that excludes a patient if they do not fall within the stated age range | age,40:90 |
 | lastEncounter | \[Max years\] | A step that excludes patients if their last encounter with a HCP was greater than the stated number of years. | lastEncounter,5 |
-| codelistsTemporal | \[codelistA.csv\]:\[codelistB.csv\]:\[Min days (excl)\]:\[Max days (excl)\] | A step that identifies a case if a patient has a diagnosis from codelistB and a diagnsos from codelistB, and the diagnosis from codelistB was made _within_ the stated range. | codelistA.csv:codelistB.csv:10:20 |
+| codelistsTemporal | \[codelistA.csv\]:\[codelistB.csv\]:\[Min days (excl)\]:\[Max days (excl)\] | A step that identifies a case if a patient has a diagnosis from codelistA and a diagnosis from codelistB, and the diagnosis from codelistB was made _within_ the stated range. | codelistA.csv:codelistB.csv:10:20 |
 
 #### Example
 
